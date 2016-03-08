@@ -27,4 +27,4 @@
 └── tests/            (AwesomeTitle 테스트용 패키지)
 ```
 
-Issue #93 에서 진행하고 있습니다. 패키지에 대한 설명은 저기서 확인하세요.
+[Issue #93 에서 진행하고 있습니다. 패키지에 대한 설명은 여기서 확인하세요.](https://github.com/minhoryang/AwesomeTitle/issues/93)
