@@ -12,6 +12,8 @@ git config --global user.email "자신의 Github이메일"
 git config --global core.editor vim
 ```
 
+[[어떤 소스코드부터 봐야할 지 궁금하시다면, 폴더구조부터 봐보세요!|AwesomeTitle-폴더-구조!]]
+
 ## 2. Pyenv를 이용해 자신이 사용할 Python 환경을 맞춥니다!
 ```bash
 pyenv local python3.5.1-awesometitle
