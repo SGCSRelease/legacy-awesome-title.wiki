@@ -2,7 +2,7 @@
 
 ## 1. 소스코드를 받습니다
 ```bash
-git clone https://github.com/minhoryang/AwesomeTitle.git
+git clone https://github.com/SGCSRelease/AwesomeTitle.git
 cd AwesomeTitle
 ```
 깃의 기본 설정입니다. 아래의 명령을 한번도 쳐 본 기억이 없다면, (새 컴퓨터에서 작업을 하신다면,) 아래의 명령을 쳐주세요.
