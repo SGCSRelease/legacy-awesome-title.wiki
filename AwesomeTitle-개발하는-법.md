@@ -20,6 +20,14 @@ pyenv local python3.5.1-awesometitle
 ```
 [(참고) pyenv 설치법](https://minhoryang.github.io/ko/posts/aws-ec2-instance-creation-for-python-dev/)
 
+---
+
+**Windows에서 시작하는 경우**
+
+pyenv의 개발자인 yyuu씨는 Windows "따위"에 시간낭비 하고 싶지 않다고 합니다. [해당 이슈](https://github.com/pyenv/pyenv/issues/62)
+
+대신 pyenv가 아닌 [anaconda](https://www.anaconda.com/download/)를 사용하면 Windows 환경에서도 훌륭한 가상환경을 설정할 수 있습니다.
+
 ## 3. 파이선 패키지 설치
 ```bash
 pip install -r requirements.txt
