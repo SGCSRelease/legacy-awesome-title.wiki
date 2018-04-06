@@ -39,7 +39,7 @@ pip install -r requirements.txt
 - PW: awesometitle
 - DB: awesometitle
 
-[(참고) mysql 설치 및 phpmyadmin을 통한 mysql 관리 **(TODO)**](https://github.com/SGCSRelease/AwesomeTitle/wiki/mysql-%EC%84%A4%EC%B9%98-%EB%B0%8F-phpmyadmin%EC%9D%84-%ED%86%B5%ED%95%9C-mysql-%EA%B4%80%EB%A6%AC)
+[(참고) mysql 및 phpmyadmin 설정 **(TODO)**](https://github.com/SGCSRelease/AwesomeTitle/wiki/mysql-%EB%B0%8F-phpmyadmin-%EC%84%A4%EC%A0%95)
 
 ## 5. AwesomeTitle 설정하기
 ```bash
