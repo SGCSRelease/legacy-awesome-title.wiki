@@ -43,7 +43,7 @@ pip install -r requirements.txt
 
 ## 5. AwesomeTitle 설정하기
 ```bash
-python manage.py config
+FLASK_APP=app.py flask config
 ```
 
 **아래와 같은 물음에 답을 해주시면 되겠습니다.**
@@ -79,14 +79,18 @@ pip install -r requirements.txt
 - **Config.py 파일도 다시 생성합니다**
 
 ```bash
-python manage.py config
+FLASK_APP=app.py flask config
 ```
 
 - phpmyadmin에서 DB를 초기화합니다.
 - 다시 DB를 구성합니다
 
 ```bash
-python manage.py db upgrade
+FLASK_APP=app.py flask db upgrade
+```
+- 아래 코드를 개발 전 실행시키면 매번 `FLASK_APP=app.py`를 쓸 필요가 없습니다.
+```bash
+export FLASK_APP=app.py
 ```
 
 ## 3. 작업할 브랜치를 만듭니다.
@@ -102,9 +106,9 @@ git checkout issue_no_10
 
 ### 4-2. DB구조에 변화를 주었을 때는 Migrate 스크립트를 만듭니다.
 ```bash
-python manage.py db migrate
-python manage.py db edit  # 꼭 확인!
-python manage.py db upgrade
+FLASK_APP=app.py flask db migrate
+FLASK_APP=app.py flask db edit  # 꼭 확인!
+FLASK_APP=app.py flask db upgrade
 ```
 - Migrate 후 꼭 생성된 파일을 edit 명령으로 확인해봅시다.
 
